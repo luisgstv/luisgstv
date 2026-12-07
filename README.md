@@ -1,31 +1,25 @@
-# Hi there 👋, my name is Luis Gustavo!
-**`Python Software Developer`**
 
-I'm a Software Developer passionate about solving real-life problems with code and building new things from scratch.
+# Hi there 👋, I'm Luis Gustavo!
 
-- 🌱 I’m currently improving my knowledge and skills in Python.
-- 💬 Ask me about Web Scraping, Web Automation.
+**`Python Software Engineer`**
+
+I'm a Brazilian software engineer with 3+ years of experience in backend development, web scraping, automation and applied AI/ML.
+
+I enjoy building things from scratch, understanding how systems work and solving challenging technical problems.
+
+- ⭐ Top Rated on [Upwork](https://www.upwork.com/freelancers/~01ae938eafb8b7060d) with 100% Job Success and 2,000+ hours worked.
+- 💻 Experience building and deploying production applications.
+- ⚙️ Particularly interested in software architecture, automation and applied AI.
 
 ---
 
-### Languages
+### Languages & Technologies
 
-<p>
-    <img alt="Python" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-    <img alt="HTML5" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-    <img alt="CSS3" width="50px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-</p>
+[![My Skills](https://skillicons.dev/icons?i=python,django,postgres,redis,sklearn,tensorflow,docker,aws,linux,nginx,git,github&perline=6)](https://skillicons.dev)
 
-<!---
-#
-### Projects I've made
-
-- projeto 1
-- projeto 2
-- projeto 3
-
---->
 ---
 
-### Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=luisgstv&show_icons=true&theme=material-palenight)  
+### Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-gustavo-leite-damas-15a502292)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ae938eafb8b7060d)
